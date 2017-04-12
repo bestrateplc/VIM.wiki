@@ -1,1 +1,1 @@
-Welcome to the VIM wiki!
+Welcome to the VIMs wiki!
